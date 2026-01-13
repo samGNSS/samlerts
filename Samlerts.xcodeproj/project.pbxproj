@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		278216992F15D08C00F09670 /* main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 278216982F15D08C00F09670 /* main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2782167C2F15CCEE00F09670 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		2782166C2F15CCED00F09670 /* Samlerts.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Samlerts.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2782167B2F15CCEE00F09670 /* SamlertsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SamlertsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		278216852F15CCEE00F09670 /* SamlertsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SamlertsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		278216982F15D08C00F09670 /* main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = main.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		278216632F15CCED00F09670 = {
 			isa = PBXGroup;
 			children = (
+				278216982F15D08C00F09670 /* main.storyboard */,
 				2782166E2F15CCED00F09670 /* Samlerts */,
 				2782167E2F15CCEE00F09670 /* SamlertsTests */,
 				278216882F15CCEE00F09670 /* SamlertsUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				278216992F15D08C00F09670 /* main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
